@@ -1,4 +1,4 @@
-# simplemde-markdown-editor build and release workflow.
+# build and release workflow.
 
 To release a new version of simplemde-markdown-editor, one need to follow following guidelines.
 
